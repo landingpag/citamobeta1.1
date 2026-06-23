@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-citamo-surface text-citamo-ink font-sans;
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-4 py-2 rounded-xl bg-citamo-coral text-white font-semibold hover:bg-citamo-coral-dark transition-colors;
+  }
+
+  .btn-secondary {
+    @apply px-4 py-2 rounded-xl border border-citamo-border bg-citamo-card text-citamo-ink font-semibold hover:bg-citamo-hover transition-colors;
+  }
+
+  .btn-success {
+    @apply px-4 py-2 rounded-xl bg-success text-white font-semibold hover:opacity-90 transition-opacity;
+  }
+
+  .btn-danger {
+    @apply px-4 py-2 rounded-xl bg-danger text-white font-semibold hover:opacity-90 transition-opacity;
+  }
+
+  .card {
+    @apply bg-citamo-card border border-citamo-border rounded-2xl p-6;
+  }
+
+  .badge {
+    @apply inline-block px-3 py-1 rounded-xl text-sm font-semibold;
+  }
+
+  .badge-success {
+    @apply badge bg-success/20 text-success;
+  }
+
+  .badge-pending {
+    @apply badge bg-warning/20 text-warning;
+  }
+
+  .badge-waiting {
+    @apply badge bg-citamo-teal/20 text-citamo-teal;
+  }
+
+  .badge-available {
+    @apply badge bg-citamo-teal/20 text-citamo-teal;
+  }
+
+  .badge-cancelled {
+    @apply badge bg-danger/20 text-danger;
+  }
+
+  .input {
+    @apply bg-citamo-hover border border-citamo-border rounded-xl px-4 py-2 text-citamo-ink placeholder:text-citamo-muted focus:outline-none focus:border-citamo-coral transition-colors;
+  }
+
+  .heading-lg {
+    @apply text-4xl font-extrabold text-citamo-ink;
+  }
+
+  .heading-md {
+    @apply text-2xl font-extrabold text-citamo-ink;
+  }
+
+  .heading-sm {
+    @apply text-lg font-semibold text-citamo-ink;
+  }
+
+  .text-muted {
+    @apply text-citamo-muted;
+  }
+
+  .text-faint {
+    @apply text-citamo-faint;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: @apply bg-citamo-card;
+}
+
+::-webkit-scrollbar-thumb {
+  background: @apply bg-citamo-border;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: @apply bg-citamo-muted;
+}
